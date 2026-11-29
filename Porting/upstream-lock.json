@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/assemblyai",
-      "reviewedVersion": "3.0.85",
+      "reviewedVersion": "3.0.88",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-11-01 delta: Docs/Archive/WeeklyUpstreamAudit20261101.json; 2026-11-08 delta: Docs/Archive/WeeklyUpstreamAudit20261108.json; 2026-11-14 delta: Docs/Archive/WeeklyUpstreamAudit20261114.json; 2026-11-22 delta: Docs/Archive/WeeklyUpstreamAudit20261122.json",
+      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-KDElt6/sKYCxZrbzFBAGciqiqnNJVIrE3ats7MRHJaffwO3LS0ust1BioMC7KpBXIPHJwssRJsC8ml3klNRDyA==",
-      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.85",
-      "testRef": "9b8c25e582bb2ca97e459ba3f8f6b325cb9dfb22",
+      "archiveIntegrity": "sha512-U0V37wRx5x19FwtimY0S9UfwDKi8ispRUEWwFwT8rN4K4YH0lrcDwoF3oHCtLwm8aEZFfNYBm5yUq1nx41lTYw==",
+      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.88",
+      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-22: reviewed the published source and declarations and the matching-release test diffs. Native evidence and explicitly retained coverage gaps are in Docs/Archive/WeeklyUpstreamAudit20261122.json."
+      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0
+## 1.3.1
 
-- Add buffered speech synthesis with MP3 and PCM encoding and a distinct speech host. The transcription adapter recognizes assemblyai-stt-3-7, sends speech_models and reports migration warnings for older IDs. Reviewed npm: @ai-sdk/assemblyai 3.0.82 to 3.0.85. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. Speech is buffered. Existing native STT GET-query and schema differences are recorded in the audit. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.
-  Compatibility: Additive speech API and settings. The transcription adapter places every supplied model ID in the speech_models array.
+- Align AssemblyAI requests with @ai-sdk/assemblyai 3.0.88. Document how to pass base64-encoded recordings through the native Data API, and verify the published MP3 fixture uploads as binary with the exact wire bytes. The owning AssemblyAI suite passed 63 offline tests. Reviewed npm @ai-sdk/assemblyai 3.0.85 to 3.0.88. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
+  Compatibility: Existing Data-based transcription and speech selectors remain source compatible. The request carries the current npm user-agent suffix.
