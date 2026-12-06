@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.4.0
 
-- Align AssemblyAI requests with @ai-sdk/assemblyai 3.0.88. Document how to pass base64-encoded recordings through the native Data API, and verify the published MP3 fixture uploads as binary with the exact wire bytes. The owning AssemblyAI suite passed 63 offline tests. Reviewed npm @ai-sdk/assemblyai 3.0.85 to 3.0.88. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
-  Compatibility: Existing Data-based transcription and speech selectors remain source compatible. The request carries the current npm user-agent suffix.
+- Add native realtime transcription, raw audio framing, finalized turns, options and usage. Escape provider warning values. Upstream evidence reviewed against @ai-sdk/assemblyai 3.0.92.
+  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0.

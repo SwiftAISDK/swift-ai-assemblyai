@@ -19,6 +19,6 @@
         "description": "API key, sent in the `authorization` header. Required unless `apiKey` or `apiKeyProvider` is set in settings."
       }
     ],
-    "notes": "AssemblyAI file transcription with timed words and automatic language detection, plus buffered Speech V4 for MP3 and PCM output."
+    "notes": "AssemblyAI file transcription and streaming turns with native audio framing. Generates MP3 and PCM through Speech V4."
   }
 ]

@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/assemblyai",
-      "reviewedVersion": "3.0.88",
+      "reviewedVersion": "3.0.92",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-U0V37wRx5x19FwtimY0S9UfwDKi8ispRUEWwFwT8rN4K4YH0lrcDwoF3oHCtLwm8aEZFfNYBm5yUq1nx41lTYw==",
-      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.88",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-+IGZHmOLeOcX9sT4UjPPL6559gS/+EG9uxZ9lbGWRVshioL8ZP/D5D3LrweDeRniMRj7uPRKGPbOM6ZtB/Z3Uw==",
+      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.92",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }
