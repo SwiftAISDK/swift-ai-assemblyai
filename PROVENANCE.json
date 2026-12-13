@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-assemblyai",
-  "version": "1.4.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.4.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,29 +17,29 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Add native realtime transcription, raw audio framing, finalized turns, options and usage. Escape provider warning values. Upstream evidence reviewed against @ai-sdk/assemblyai 3.0.92.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/assemblyai request identity to 3.0.96.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-assemblyai",
   "upstream": [
     {
       "name": "@ai-sdk/assemblyai",
-      "reviewedVersion": "3.0.92",
+      "reviewedVersion": "3.0.96",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-+IGZHmOLeOcX9sT4UjPPL6559gS/+EG9uxZ9lbGWRVshioL8ZP/D5D3LrweDeRniMRj7uPRKGPbOM6ZtB/Z3Uw==",
-      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.92",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-q//Hm+fS/b4KgBQcTBxpTphCSzQox4awreINnXhtEGQIUPUC3YzIj+lOb/16VhYC4GJ72apoo0jT/SUb1vM74g==",
+      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.96",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/assemblyai request identity to 3.0.96."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Sources/SwiftAIAssemblyAI/AssemblyAIProvider.swift",
-      "sha256": "f0ed700517cec54fa49e01f421fdfcc25d7dfb9696deb19a7014caeab464d2bb"
+      "sha256": "15f5c2da05e0e5bf0b0261e5845e2d9e57922811a37c2833b325435feb7042ea"
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Sources/SwiftAIAssemblyAI/AssemblyAISpeechModel.swift",
@@ -94,7 +94,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Sources/SwiftAIAssemblyAI/PublishedModelCapabilities.swift",
-      "sha256": "b73da7bcd1724b297ba5214b9456927dd0dd44cd9797fd302acd4d50c6831fe2"
+      "sha256": "86b8fe795039d78be5451b4d1b30b497182a2012542dd365e87cf91b61afa22a"
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Tests/SwiftAIAssemblyAITests/AssemblyAIErrorParityTests.swift",
@@ -102,11 +102,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Tests/SwiftAIAssemblyAITests/AssemblyAIProviderTests.swift",
-      "sha256": "62541fc481e95dbf427e1815e4607935dae2aa157497d5ac6e50bf651fbf7e7f"
+      "sha256": "5c2d1115479c91dabc6c13b00b6ed7c3aab950525ae0d6ccbacc0abb46b52fa0"
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Tests/SwiftAIAssemblyAITests/AssemblyAISpeechModelTests.swift",
-      "sha256": "3993133a618f09a60ce365f2599fa36dc53e432970a26916d709e2224b049201"
+      "sha256": "ba52a422abe2aeb71b6866292f59f83a204e27a2dc64674fa179ff1b9a8ac118"
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Tests/SwiftAIAssemblyAITests/AssemblyAIStreamingUpstreamTests.swift",
@@ -114,7 +114,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Tests/SwiftAIAssemblyAITests/AssemblyAIUpstreamParityTests.swift",
-      "sha256": "f79558b6813b4d61d6e41a6f02584a946bdea8ce0f94c80064bc027e15c325f3"
+      "sha256": "42aa3133bf9c394359cba20a33ceec57f5826130b46de5cb2a28dde59d6f5f85"
     },
     {
       "canonicalPath": "Packages/swift-ai-assemblyai/Tests/SwiftAIAssemblyAITests/FixtureDownloadTransport.swift",
