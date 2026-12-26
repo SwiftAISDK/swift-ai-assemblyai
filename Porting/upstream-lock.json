@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/assemblyai",
-      "reviewedVersion": "3.0.96",
+      "reviewedVersion": "3.0.103",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.assemblyAI`, `AssemblyAITranscriptionModel`, `AssemblyAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-assemblyai/Porting/map.json and the package test suite. Matching-release comparison for 3.0.96 to 3.0.103.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-q//Hm+fS/b4KgBQcTBxpTphCSzQox4awreINnXhtEGQIUPUC3YzIj+lOb/16VhYC4GJ72apoo0jT/SUb1vM74g==",
-      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.96",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-EbOLRBiw+/HYi7QACqMEQea7BskkvNbA0Xyoq9ZsgzqQu5Sh+Rifd5Dw1gfFXOr46VWdd25+ArrsZG/hJN/EoQ==",
+      "sourceRef": "npm:@ai-sdk/assemblyai@3.0.103",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/assemblyai request identity to 3.0.96."
+      "contractReview": "The status poll already uses the final GET response headers and raw JSON, including configured request headers. Update the request identity."
     }
   ]
 }
